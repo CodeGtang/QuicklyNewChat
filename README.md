@@ -30,6 +30,8 @@ A mod for **Claude Code Desktop** (the Code tab): select text in a conversation,
 
 也可以在輸入框打 `/new-chat` 開啟同一個面板。
 
+開出的新對話會放在側邊欄的最上層，不會一層層巢狀在原本的對話底下。
+
 ### 安裝
 
 在終端機的 Claude Code 提示列輸入：
@@ -92,6 +94,8 @@ The panel offers:
 - **Model**: default (same as the current chat), Opus, Sonnet, Haiku, Fable.
 
 You can also type `/new-chat` to open the same panel.
+
+New chats are placed at the top level of the sidebar instead of nesting under the chat they came from.
 
 ### Install
 

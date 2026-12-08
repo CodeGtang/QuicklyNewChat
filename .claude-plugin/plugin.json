@@ -1,6 +1,6 @@
 {
   "name": "quickly-new-chat",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Right-click selected text in Claude Code Desktop to open a new chat with it, right away or after picking the place and model",
   "license": "MIT",
   "types": "./types/index.d.ts"

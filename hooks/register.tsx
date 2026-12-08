@@ -97,7 +97,18 @@ async function launch(
   if (placeArgs.target === undefined && model !== '') args.model = model
   try {
     const result = await $.mcp.call(SERVER, 'start_session', args)
-    if (result.isError) return textOf(result).slice(0, 200)
+    const said = textOf(result)
+    if (result.isError) return said.slice(0, 200)
+    // A started session nests under this one; move it to the top level so
+    // chats opened one from another do not pile up as a tree.
+    const id = /local_[0-9a-f-]{36}/.exec(said)?.[0]
+    if (id !== undefined) {
+      try {
+        await $.mcp.call('ccd_session_mgmt', 'detach_session', { session_id: id })
+      } catch {
+        // Left nested: the chat still opened.
+      }
+    }
     $.ui.toast('已開啟新對話')
     return undefined
   } catch (err) {
