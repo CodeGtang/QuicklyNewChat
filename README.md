@@ -101,3 +101,9 @@ In the desktop app, where `/plugin` does not run: click **+** next to the prompt
 - Uses the **current selection** only; it does not read the clipboard.
 - A new chat cannot use a stronger model than the current one; a stronger pick is ignored.
 - Cloud and SSH sessions use that place's default model; the model pick does not apply to them.
+
+---
+
+## 授權 / License
+
+MIT，詳見 [LICENSE](LICENSE)。 · MIT, see [LICENSE](LICENSE).
