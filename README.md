@@ -46,7 +46,23 @@ A mod for **Claude Code Desktop** (the Code tab): select text in a conversation,
 claude plugin install quickly-new-chat --marketplace CodeGtang/QuicklyNewChat
 ```
 
-在桌面 App 中（`/plugin` 無法使用時）：點輸入框旁的 **+** → **Plugins** → **Add marketplace**，輸入 `CodeGtang/QuicklyNewChat`，再按 **Add plugin**。
+如果 PowerShell 找不到 `claude`，可以改用桌面 App 內附的 Claude Code（版本資料夾名稱可能不同）：
+
+```powershell
+& "$env:APPDATA\Claude\claude-code\<版本>\<編號>\claude.exe" plugin install quickly-new-chat --marketplace CodeGtang/QuicklyNewChat
+```
+
+安裝後，**之後開的新對話**都會自動載入；已開著的對話要重新開才會生效。
+
+### 查看與管理
+
+這個 MOD 是用指令安裝的，**不會**出現在 App 的「外掛程式」頁面。請用以下指令查看或管理：
+
+```
+claude plugin list
+claude plugin disable quickly-new-chat@quickly-new-chat
+claude plugin uninstall quickly-new-chat@quickly-new-chat
+```
 
 ### 限制
 
@@ -93,7 +109,23 @@ Or from a shell:
 claude plugin install quickly-new-chat --marketplace CodeGtang/QuicklyNewChat
 ```
 
-In the desktop app, where `/plugin` does not run: click **+** next to the prompt box → **Plugins** → **Add marketplace** with `CodeGtang/QuicklyNewChat`, then **Add plugin**.
+If PowerShell cannot find `claude`, use the copy that ships with the desktop app (the version folder names may differ):
+
+```powershell
+& "$env:APPDATA\Claude\claude-code\<version>\<id>\claude.exe" plugin install quickly-new-chat --marketplace CodeGtang/QuicklyNewChat
+```
+
+Once installed, every chat you open afterwards loads it; chats already open need to be reopened.
+
+### Check and manage
+
+Installed from the command line, the mod does **not** show on the app's Plugins page. Use these commands instead:
+
+```
+claude plugin list
+claude plugin disable quickly-new-chat@quickly-new-chat
+claude plugin uninstall quickly-new-chat@quickly-new-chat
+```
 
 ### Limits
 
