@@ -1,0 +1,5 @@
+{
+  "name": "quickly-new-chat",
+  "owner": { "name": "CodeGtang" },
+  "plugins": [{ "name": "quickly-new-chat", "source": "./" }]
+}

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" font-family="Segoe UI, Microsoft JhengHei, PingFang TC, sans-serif">
+  <rect width="640" height="300" fill="#f6f5f1"/>
+  <text x="32" y="56" font-size="18" fill="#3d3929">請幫我把這段需求拆成</text>
+  <rect x="210" y="38" width="214" height="26" rx="3" fill="#2f6fde"/>
+  <text x="218" y="57" font-size="18" fill="#ffffff">整理 README 的安裝步驟</text>
+  <g transform="translate(250,84)">
+    <rect x="4" y="6" width="330" height="200" rx="10" fill="#000" opacity="0.08"/>
+    <rect width="330" height="200" rx="10" fill="#ffffff" stroke="#e2e0d8"/>
+    <text x="20" y="32" font-size="15" fill="#3d3929">複製</text>
+    <text x="310" y="32" font-size="13" fill="#8a8678" text-anchor="end">Ctrl+C</text>
+    <line x1="12" y1="48" x2="318" y2="48" stroke="#ecebe5"/>
+    <rect x="8" y="56" width="314" height="54" rx="6" fill="#efeae0"/>
+    <text x="20" y="78" font-size="15" fill="#3d3929" font-weight="600">開新對話</text>
+    <text x="20" y="99" font-size="12.5" fill="#8a8678">用目前對話的資料夾與模型，直接開啟</text>
+    <text x="20" y="136" font-size="15" fill="#3d3929" font-weight="600">開新對話（設定…）</text>
+    <text x="20" y="157" font-size="12.5" fill="#8a8678">先選環境與模型</text>
+    <line x1="12" y1="172" x2="318" y2="172" stroke="#ecebe5"/>
+    <text x="20" y="192" font-size="15" fill="#3d3929">從這裡分叉</text>
+  </g>
+</svg>
